@@ -9,7 +9,7 @@ public class UserService {
     /**
      * Get user by ID.
      */
-    public User getUser(Long id) {
+    public User getUserById(Long id) {
         return new User(id, "Test User");
     }
     
